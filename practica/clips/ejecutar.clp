@@ -1,0 +1,8 @@
+;;; Carga y ejecuta el sistema:  clips -f2 ejecutar.clp   (o (batch* "ejecutar.clp") desde CLIPS)
+(clear)
+(load "main.clp")
+(load "ontologia.clp")
+(load "programa.clp")
+(reset)
+(run)
+(exit)

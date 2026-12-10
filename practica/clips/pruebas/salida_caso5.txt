@@ -1,0 +1,30 @@
+==============================================================================
+  SISTEMA EXPERTO DE PROGRAMAS DE EJERCICIO FÍSICO PARA PERSONAS MAYORES
+  Basado en las guías de la SEGG, el Ayuntamiento de Madrid, el HRU de Málaga,
+  la SEH-LELHA y 'Ejercicio físico es salud'.
+==============================================================================
+Responda a las preguntas escribiendo el número o el valor que se pide.
+--- DATOS PERSONALES ---
+Nombre: Luis
+Edad (años) [65-110]: 70
+Sexo:
+   1. hombre
+   2. mujer
+  Opción [1-2]: 1
+Peso (kg) [30-250]: 80
+Altura (cm) [120-220]: 172
+--- SEGURIDAD ---
+¿Tiene ACTUALMENTE alguna de estas situaciones?
+   0. Ninguna
+   1. Dolor u opresión en el pecho en reposo o angina que ha empeorado
+   2. Infarto, cirugía cardiaca o embolia en el último mes
+   3. Fiebre, gripe o una infección aguda
+   4. Mareos, desmayos o palpitaciones en reposo en los últimos días
+   5. Tensión arterial en reposo por encima de 160/100 sin controlar
+  Escriba los números separados por espacios: 1 3
+  NO SE PUEDE RECOMENDAR UN PROGRAMA DE EJERCICIO EN ESTE MOMENTO
+Ha indicado estas situaciones, que son contraindicaciones para empezar a hacer ejercicio:
+  - Dolor u opresión en el pecho en reposo o angina que ha empeorado
+  - Fiebre, gripe o una infección aguda
+Consulte con su médico. Cuando la situación esté controlada o resuelta,
+vuelva a utilizar el sistema para obtener su programa de ejercicios.

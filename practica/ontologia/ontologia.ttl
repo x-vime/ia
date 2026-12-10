@@ -1,0 +1,2194 @@
+@prefix : <http://www.fib.upc.edu/ia/sbc-ejercicio-mayores#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://www.fib.upc.edu/ia/sbc-ejercicio-mayores> a owl:Ontology ;
+    rdfs:comment "Ontología del sistema basado en el conocimiento que genera programas semanales de ejercicio físico para personas de 65 o más años según su edad, su nivel de forma física y sus enfermedades crónicas."@es .
+
+:AbdominalesHombros a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Tumbado, despegar los hombros de la colchoneta echando aire, sin tirar del cuello, y volver."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Abdominales (despegar hombros)"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :EnSuelo,
+        :FlexionTronco ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Abdomen .
+
+:AbdominalesOblicuos a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Tumbado con los hombros despegados, inclinarse para tocar el tobillo del mismo lado, alternando."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Abdominales oblicuos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :EnSuelo,
+        :FlexionTronco,
+        :TorsionTronco ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Abdomen .
+
+:AperturasPectoral a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Brazos a la altura de los hombros con los codos doblados; juntar las pesas por delante y separar."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Aperturas de pectoral"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Mancuernas ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Hombros,
+        :Pecho .
+
+:ArtritisReumatoide a :EnfermedadMusculoesqueletica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltoImpacto,
+        :CargaArticular ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Artritis reumatoide"^^xsd:string ;
+    :objetivo_prioritario :Flexibilidad,
+        :Fuerza ;
+    :objetivo_secundario :Resistencia ;
+    :precauciones "Ajuste la carga de fuerza al dolor; trabaje también las manos."^^xsd:string,
+        "En los brotes de inflamación sustituya la fuerza por movilidad suave."^^xsd:string ;
+    :recomienda_actividad :Aquagym,
+        :Natacion .
+
+:Artrosis a :EnfermedadMusculoesqueletica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltoImpacto,
+        :CargaArticular ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Artrosis"^^xsd:string ;
+    :objetivo_prioritario :Flexibilidad,
+        :Fuerza ;
+    :objetivo_secundario :Resistencia ;
+    :precauciones "El ejercicio no debe doler: si una articulación duele, reduzca la carga."^^xsd:string,
+        "Reducir peso es fundamental para proteger el cartílago."^^xsd:string ;
+    :recomienda_actividad :Aquagym,
+        :BicicletaEstaticaEj,
+        :Natacion .
+
+:Asma a :EnfermedadRespiratoria,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltaIntensidad ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Asma"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Flexibilidad ;
+    :precauciones "Haga un calentamiento largo y evite el aire frío y seco; tenga el inhalador a mano."^^xsd:string ;
+    :recomienda_actividad :Natacion,
+        :RespiracionDiafragmatica .
+
+:CaminarLinea a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "Caminar sobre una línea juntando el talón del pie de delante con los dedos del de atrás, cerca de una pared."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Caminar en línea recta talón-punta"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :Piernas,
+        :Tobillos .
+
+:CardiopatiaIsquemica a :EnfermedadCardiovascular,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "si"^^xsd:string ;
+    :borg_maximo 13 ;
+    :contraindica :AltaIntensidad,
+        :AltoImpacto,
+        :EsfuerzoIsometrico ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "si"^^xsd:string ;
+    :nombre "Cardiopatía isquémica (angina estable o infarto antiguo)"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Flexibilidad,
+        :Fuerza ;
+    :precauciones "Evite la actitud competitiva y lleve siempre la medicación de rescate."^^xsd:string,
+        "No empiece ni continúe el ejercicio si nota dolor u opresión en el pecho, palpitaciones o mareo."^^xsd:string,
+        "No haga ejercicio en ayunas: espere 1-2 horas después de una comida ligera."^^xsd:string,
+        "Respete la frecuencia cardiaca indicada por su cardiólogo y controle el pulso durante la sesión."^^xsd:string ;
+    :recomienda_actividad :BicicletaEstaticaEj,
+        :CaminarIntervalos .
+
+:CiclismoExterior a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Paseo en bicicleta a intensidad ligera-moderada, sin impacto articular."^^xsd:string ;
+    :duracion_bloque 30 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "5.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Ciclismo"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Bicicleta ;
+    :tiene_caracteristica :RiesgoCaida ;
+    :trabaja_objetivo :Resistencia ;
+    :trabaja_parte :Piernas .
+
+:CrucesBrazos a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Cruzar los brazos delante del cuerpo y subirlos descruzándolos; bajar cruzando."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Cruces de brazos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Brazos,
+        :Hombros .
+
+:Depresion a :EnfermedadNeuropsicologica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 15 ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 4 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Depresión o ansiedad"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "Prefiera actividades en grupo y marque objetivos fáciles de alcanzar."^^xsd:string ;
+    :recomienda_actividad :BaileAdaptado,
+        :CaminarRitmo,
+        :TaiChi .
+
+:DesplazamientosLastre a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "Desplazarse hacia delante, atrás y a los lados llevando un peso ligero (2-4 kg)."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Ejercicio físico es salud"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Mantenimiento ;
+    :nombre "Desplazamientos multidireccionales con peso"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Mancuernas ;
+    :tiene_caracteristica :EquilibrioAvanzado ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :CuerpoCompleto,
+        :Piernas .
+
+:DeterioroCognitivo a :EnfermedadNeuropsicologica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 13 ;
+    :contraindica :EquilibrioAvanzado,
+        :RiesgoCaida ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Deterioro cognitivo leve"^^xsd:string ;
+    :objetivo_prioritario :Equilibrio,
+        :Resistencia ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "Haga los ejercicios acompañado y con instrucciones sencillas."^^xsd:string ;
+    :recomienda_actividad :BaileAdaptado,
+        :TaiChi .
+
+:Diabetes2 a :EnfermedadMetabolica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 4 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Diabetes tipo 2"^^xsd:string ;
+    :objetivo_prioritario :Fuerza,
+        :Resistencia ;
+    :objetivo_secundario :Flexibilidad ;
+    :precauciones "El efecto del ejercicio sobre la glucosa dura 1-2 días: no deje pasar más de dos días sin actividad."^^xsd:string,
+        "Lleve azúcar o un zumo encima y, si puede, haga ejercicio acompañado."^^xsd:string,
+        "Mida la glucosa antes y después: no empiece con más de 250 mg/dl (con cetonas) o 300 mg/dl; si está por debajo de 100 mg/dl tome hidratos antes."^^xsd:string,
+        "Revise y cuide los pies a diario y use calzado con buena amortiguación."^^xsd:string ;
+    :recomienda_actividad :BicicletaEstaticaEj,
+        :CaminarRitmo .
+
+:DiagonalCuello a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Llevar la mirada arriba a la derecha y después abajo a la izquierda; repetir en sentido contrario."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Diagonal de cuello"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Cuello .
+
+:Dislipemia a :EnfermedadMetabolica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 4 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Colesterol alto (dislipemia)"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "El ejercicio aeróbico moderado y prolongado ayuda a bajar el colesterol LDL y subir el HDL."^^xsd:string ;
+    :recomienda_actividad :BicicletaEstaticaEj,
+        :CaminarRitmo .
+
+:DolorLumbar a :EnfermedadMusculoesqueletica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltoImpacto,
+        :FlexionTronco,
+        :TorsionTronco ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Dolor lumbar crónico o hernia discal"^^xsd:string ;
+    :objetivo_prioritario :Flexibilidad ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "Evite flexionar y girar la columna con carga; pare si el dolor se irradia a la pierna."^^xsd:string ;
+    :recomienda_actividad :CaminarRitmo,
+        :Natacion .
+
+:EPOC a :EnfermedadRespiratoria,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "si"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltaIntensidad,
+        :EsfuerzoIsometrico ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "si"^^xsd:string ;
+    :nombre "Enfermedad pulmonar obstructiva crónica (EPOC)"^^xsd:string ;
+    :objetivo_prioritario :Fuerza,
+        :Resistencia ;
+    :objetivo_secundario :Flexibilidad ;
+    :precauciones "Lleve el inhalador de rescate; si aumenta mucho el ahogo, pare y úselo."^^xsd:string,
+        "No haga ejercicio en catarros o descompensaciones; con calor, baje el ritmo."^^xsd:string,
+        "No use la frecuencia cardiaca para medir la intensidad: guíese por la sensación de ahogo y la escala de Borg."^^xsd:string ;
+    :recomienda_actividad :BicicletaEstaticaEj,
+        :CaminarIntervalos,
+        :RespiracionDiafragmatica .
+
+:ElevacionLateralBrazos a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Con una pesa en cada mano, subir los brazos estirados hasta la altura de los hombros y bajar."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Elevación lateral de brazos (deltoides)"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Mancuernas ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Hombros .
+
+:ElevacionLateralPierna a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Agarrado a una silla, separar la pierna estirada hacia el lado 15-20 cm y bajar despacio."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Elevación lateral de pierna"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :ApoyoMonopodal ;
+    :trabaja_objetivo :Equilibrio,
+        :Fuerza ;
+    :trabaja_parte :Cadera .
+
+:ElevacionTalones a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "De pie, con los pies alineados con la cadera, subir y bajar los talones despacio."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Elevación de talones"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Piernas,
+        :Tobillos .
+
+:EstiramientoCuadricepsPie a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Apoyado en una silla, coger el pie y llevar el talón hacia el glúteo."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Estiramiento de cuádriceps de pie"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :ApoyoMonopodal ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Piernas .
+
+:EstiramientoCuadricepsTumbado a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Tumbado de lado, llevar el talón de la pierna de arriba al glúteo (con toalla si no se llega)."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento de cuádriceps tumbado de lado"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :EnSuelo ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Piernas .
+
+:EstiramientoIsquiosBanco a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Sentado de lado en un banco con una pierna estirada encima, inclinarse hacia delante desde la cadera."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Estiramiento de isquiotibiales en banco"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :tiene_caracteristica :FlexionCaderaProfunda ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Piernas .
+
+:EstiramientoIsquiosSilla a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Detrás de una silla, agarrado al respaldo, inclinar el cuerpo flexionando las caderas con la espalda recta."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento de isquiotibiales de pie"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Piernas .
+
+:EstiramientoLateralSentado a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Sentado con la espalda recta, subir un brazo por encima de la cabeza e inclinarse suavemente hacia el lado contrario."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Sentido común (validado con el experto simulado)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento lateral sentado"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Espalda,
+        :Hombros .
+
+:EstiramientoMunecas a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Manos juntas en posición de oración; subir los codos hasta que los antebrazos queden paralelos al suelo."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento de muñecas"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Brazos .
+
+:EstiramientoPantorrillas a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Con las manos en la pared, adelantar una pierna y dejar la otra atrás con el talón apoyado."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento de pantorrillas"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Piernas,
+        :Tobillos .
+
+:EstiramientoPectoral a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Con las manos entrelazadas en la nuca, abrir y cerrar los codos."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento de pectorales"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Hombros,
+        :Pecho .
+
+:EstiramientoTobillos a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Sentado y reclinado, estirar las piernas y llevar los dedos de los pies hacia uno mismo y después hacia fuera."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento de tobillos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Tobillos .
+
+:EstiramientoTricepsToalla a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Sujetar una toalla por detrás de la espalda con una mano arriba y otra abajo y acercar las manos."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Estiramiento de tríceps con toalla"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Toalla ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Brazos,
+        :Hombros .
+
+:ExtensionCadera a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Inclinado unos 45º sobre una mesa o silla, elevar la pierna estirada hacia atrás y bajar despacio."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Extensión de cadera"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :ApoyoMonopodal ;
+    :trabaja_objetivo :Equilibrio,
+        :Fuerza ;
+    :trabaja_parte :Cadera .
+
+:ExtensionHombros a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Entrelazar las manos detrás del cuerpo con los brazos extendidos y separarlas de la espalda."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Extensión de hombros"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Hombros .
+
+:ExtensionRodilla a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Sentado, extender una pierna hasta dejarla paralela al suelo, flexionar el pie hacia la cabeza y bajar despacio."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Extensión de rodilla sentado"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Piernas .
+
+:ExtensionTriceps a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Con la pesa sobre la cabeza, bajarla detrás de la nuca doblando el codo y volver a estirar."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Extensión de tríceps"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Mancuernas ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Brazos .
+
+:FlexionBiceps a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Sentado o de pie, con una pesa en cada mano, doblar los codos llevando las manos hacia los hombros."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Flexión de bíceps"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Mancuernas ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Brazos .
+
+:FlexionCaderaPie a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Agarrado a una silla, elevar la rodilla hacia el pecho sin doblar la cintura."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Flexión de cadera de pie"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :ApoyoMonopodal,
+        :FlexionCaderaProfunda ;
+    :trabaja_objetivo :Equilibrio,
+        :Fuerza ;
+    :trabaja_parte :Cadera .
+
+:FlexionHombrosCalentamiento a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Cruzar las manos sobre la cabeza y extender los codos llevando las palmas hacia el techo."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Flexión de hombros"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Hombros .
+
+:FlexionPlantar a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "De pie, agarrado al respaldo de una silla, ponerse de puntillas, mantener 3 segundos y bajar despacio."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Flexión plantar (ponerse de puntillas)"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Equilibrio,
+        :Fuerza ;
+    :trabaja_parte :Piernas,
+        :Tobillos .
+
+:FlexionPlantarSinApoyo a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "Ponerse de puntillas sin agarrarse (con la silla cerca por seguridad)."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Flexión plantar sin sujeción"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :EquilibrioAvanzado ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :Tobillos .
+
+:FlexionRodilla a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Agarrado a una silla, doblar la rodilla llevando el talón hacia el glúteo sin mover el muslo."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Flexión de rodilla de pie"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :ApoyoMonopodal ;
+    :trabaja_objetivo :Equilibrio,
+        :Fuerza ;
+    :trabaja_parte :Piernas .
+
+:FlexionesPared a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "De pie frente a la pared, apoyar las manos a la altura del pecho y doblar los codos acercando el cuerpo."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Sentido común (validado con el experto simulado)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Flexiones contra la pared"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Brazos,
+        :Pecho .
+
+:FondosSilla a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Sentado en una silla con brazos, agarrarse a ellos y empujar hasta despegar el cuerpo del asiento; mantener 1 s y bajar despacio inspirando."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Empuje desde los brazos de la silla"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Brazos,
+        :Hombros .
+
+:FootingSuave a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Carrera suave; requiere entrenamiento previo, buen calzado y terreno adecuado."^^xsd:string ;
+    :duracion_bloque 25 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "7.0"^^xsd:float ;
+    :nivel_minimo :Mantenimiento ;
+    :nombre "Footing suave"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :tiene_caracteristica :AltaIntensidad,
+        :AltoImpacto ;
+    :trabaja_objetivo :Resistencia ;
+    :trabaja_parte :Piernas .
+
+:Fragilidad a :SituacionFuncional,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 12 ;
+    :contraindica :AltaIntensidad,
+        :AltoImpacto,
+        :EquilibrioAvanzado ;
+    :deteccion "abstraccion"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "si"^^xsd:string ;
+    :nombre "Fragilidad"^^xsd:string ;
+    :objetivo_prioritario :Equilibrio,
+        :Fuerza ;
+    :objetivo_secundario :Resistencia ;
+    :precauciones "Los ejercicios de fuerza son los más eficaces para recuperar autonomía."^^xsd:string,
+        "Progrese muy poco a poco: empiece con 5-10 minutos de aeróbico y súbalo hasta 15-30 minutos."^^xsd:string ;
+    :recomienda_actividad :LevantarseSilla,
+        :PaseoCorto .
+
+:GirosCintura a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Con las manos en la cintura, hacer círculos amplios con la cadera alternando el sentido."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Giros de cintura"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :tiene_caracteristica :TorsionTronco ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Cadera,
+        :Espalda .
+
+:Golf a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Deporte adecuado si hay buena movilidad de hombros y cadera; caminar entre hoyos añade trabajo aeróbico."^^xsd:string ;
+    :duracion_bloque 40 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "4.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Golf"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :PalosGolf ;
+    :tiene_caracteristica :MarchaProlongada,
+        :TorsionTronco ;
+    :trabaja_objetivo :Flexibilidad,
+        :Resistencia ;
+    :trabaja_parte :CuerpoCompleto .
+
+:Hipertension a :EnfermedadCardiovascular,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 13 ;
+    :contraindica :AltaIntensidad,
+        :CabezaBaja,
+        :EsfuerzoIsometrico ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 4 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Hipertensión arterial controlada"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Flexibilidad,
+        :Fuerza ;
+    :precauciones "Alargue la vuelta a la calma si toma fármacos vasodilatadores."^^xsd:string,
+        "No contenga la respiración al hacer fuerza (evite la maniobra de Valsalva): suelte el aire al hacer el esfuerzo."^^xsd:string,
+        "No haga ejercicio si la tensión en reposo supera 160/100 mmHg."^^xsd:string,
+        "Si toma betabloqueantes la frecuencia cardiaca no sube: guíese por la escala de Borg."^^xsd:string ;
+    :recomienda_actividad :BicicletaEstaticaEj,
+        :CaminarRitmo,
+        :Natacion .
+
+:HistorialCaidas a :SituacionFuncional,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltoImpacto,
+        :EquilibrioAvanzado,
+        :RiesgoCaida ;
+    :deteccion "abstraccion"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Caídas en el último año"^^xsd:string ;
+    :objetivo_prioritario :Equilibrio,
+        :Fuerza ;
+    :objetivo_secundario :Resistencia ;
+    :precauciones "Haga los ejercicios de equilibrio junto a una silla estable o con alguien cerca."^^xsd:string,
+        "Revise el hogar: buena iluminación, alfombras fijas y pasillos despejados."^^xsd:string ;
+    :recomienda_actividad :BicicletaEstaticaEj,
+        :LevantarseSilla,
+        :TaiChi .
+
+:IncontinenciaUrinaria a :EnfermedadOtra,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 15 ;
+    :contraindica :AltoImpacto ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Incontinencia urinaria"^^xsd:string ;
+    :objetivo_prioritario :Equilibrio ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "Haga los ejercicios de suelo pélvico (Kegel) todos los días."^^xsd:string ;
+    :recomienda_actividad :Kegel .
+
+:IncorporacionSemiechado a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Sentado al borde de la silla con un cojín en el respaldo, recostarse y levantar la parte superior del cuerpo sin ayudarse de las manos, con la espalda recta."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Incorporación desde semi-echado"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :FlexionTronco ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Abdomen .
+
+:InsuficienciaCardiaca a :EnfermedadCardiovascular,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "si"^^xsd:string ;
+    :borg_maximo 12 ;
+    :contraindica :AltaIntensidad,
+        :AltoImpacto,
+        :CabezaBaja,
+        :EsfuerzoIsometrico ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "si"^^xsd:string ;
+    :nombre "Insuficiencia cardiaca estable"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "La frecuencia cardiaca en reposo debería ser menor de 70 latidos por minuto."^^xsd:string,
+        "No haga ejercicio si ha ganado más de 2 kg en 1-3 días o si nota más ahogo en reposo."^^xsd:string ;
+    :recomienda_actividad :BicicletaEstaticaEj,
+        :CaminarIntervalos .
+
+:InsuficienciaRenal a :EnfermedadOtra,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 13 ;
+    :contraindica :AltaIntensidad ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Insuficiencia renal crónica"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "Evite deshidratarse y consulte con su nefrólogo la cantidad de líquido que puede beber."^^xsd:string ;
+    :recomienda_actividad :CaminarRitmo .
+
+:LateralizacionCuello a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Con los hombros relajados, acercar la oreja al hombro, volver al centro y repetir al otro lado."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Lateralización de cuello"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Cuello .
+
+:LateralizacionTronco a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Inclinar el tronco a un lado cogiendo aire y volver al centro echándolo."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Lateralización de tronco"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Espalda .
+
+:LevantarseSillaRapido a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Levantarse de la silla lo más rápido posible con control y sentarse despacio."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Ejercicio físico es salud"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Mantenimiento ;
+    :nombre "Levantarse de la silla con rapidez (potencia)"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Cadera,
+        :Piernas .
+
+:LevantarseSinManos a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "Levantarse y sentarse en una silla con los brazos cruzados sobre el pecho."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Levantarse de la silla sin usar las manos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Equilibrio,
+        :Fuerza ;
+    :trabaja_parte :Cadera,
+        :Piernas .
+
+:MarchaDirecciones a :EjercicioAerobico,
+        owl:NamedIndividual ;
+    :descripcion "Bloques de marcha hacia delante, de lado y hacia atrás cambiando el ritmo, en un espacio sin obstáculos."^^xsd:string ;
+    :duracion_bloque 10 ;
+    :fuente "Ejercicio físico es salud"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Caminar en distintas direcciones y ritmos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Equilibrio,
+        :Resistencia ;
+    :trabaja_parte :Piernas .
+
+:MarchaSuave a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Caminar despacio o marcar el paso en el sitio aumentando poco a poco el ritmo."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Guía riesgo cardiovascular SEH-LELHA"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Marcha suave en el sitio o paseo lento"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :CuerpoCompleto,
+        :Piernas .
+
+:MovilidadReducida a :SituacionFuncional,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 13 ;
+    :contraindica :AltoImpacto,
+        :ApoyoMonopodal,
+        :CargaArticular,
+        :EnSuelo,
+        :MarchaProlongada,
+        :RiesgoCaida ;
+    :deteccion "abstraccion"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "si"^^xsd:string ;
+    :nombre "Movilidad reducida"^^xsd:string ;
+    :objetivo_prioritario :Equilibrio,
+        :Fuerza ;
+    :objetivo_secundario :Flexibilidad ;
+    :precauciones "Use el bastón o andador en los desplazamientos y haga los ejercicios sentado o con apoyo."^^xsd:string,
+        "Varios paseos cortos al día son mejor que uno largo; pare antes de cansarse."^^xsd:string ;
+    :recomienda_actividad :LevantarseSilla,
+        :PaseoCorto .
+
+:MovilidadTobillos a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Sentado, flexionar y extender los tobillos y hacer círculos con los pies."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Movilidad de tobillos sentado"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Tobillos .
+
+:NeuropatiaPeriferica a :EnfermedadMetabolica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltoImpacto,
+        :MarchaProlongada ;
+    :deteccion "complicacion-diabetes"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Neuropatía periférica (pérdida de sensibilidad en los pies)"^^xsd:string ;
+    :objetivo_prioritario :Equilibrio ;
+    :precauciones "Evite carreras y saltos; revise los pies después de cada sesión."^^xsd:string ;
+    :recomienda_actividad :Aquagym,
+        :BicicletaEstaticaEj,
+        :Natacion .
+
+:Obesidad a :EnfermedadMetabolica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltoImpacto,
+        :CargaArticular ;
+    :deteccion "abstraccion"^^xsd:string ;
+    :dias_recomendados 5 ;
+    :ejercicio_intermitente "si"^^xsd:string ;
+    :nombre "Obesidad (IMC ≥ 30)"^^xsd:string ;
+    :objetivo_prioritario :Resistencia ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "Al principio haga el aeróbico en bloques cortos y aumente antes la duración que la intensidad."^^xsd:string,
+        "Combine el ejercicio con una dieta adecuada: es la forma más eficaz de perder peso."^^xsd:string ;
+    :recomienda_actividad :Aquagym,
+        :BicicletaEstaticaEj,
+        :CaminarRitmo,
+        :Natacion .
+
+:Osteoporosis a :EnfermedadMusculoesqueletica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 14 ;
+    :contraindica :AltoImpacto,
+        :FlexionTronco,
+        :RiesgoCaida,
+        :TorsionTronco ;
+    :deteccion "pregunta"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Osteoporosis"^^xsd:string ;
+    :objetivo_prioritario :Equilibrio,
+        :Fuerza ;
+    :objetivo_secundario :Resistencia ;
+    :precauciones "Mantenga la espalda recta en todos los ejercicios y evite doblar o girar la columna con carga."^^xsd:string ;
+    :recomienda_actividad :CaminarRitmo,
+        :TaiChi .
+
+:PataCojaApoyo a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "Agarrado a una silla, mantenerse sobre una pierna y después sobre la otra."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Apoyo sobre un pie con sujeción"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :requiere_material :Silla ;
+    :tiene_caracteristica :ApoyoMonopodal ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :Piernas,
+        :Tobillos .
+
+:PataCojaSinApoyo a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "Mantenerse sobre una pierna sin agarrarse; como progresión, con los ojos cerrados y alguien cerca."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Mantenimiento ;
+    :nombre "Apoyo sobre un pie sin sujeción"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :tiene_caracteristica :ApoyoMonopodal,
+        :EquilibrioAvanzado ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :Piernas,
+        :Tobillos .
+
+:PedaleoTumbado a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Tumbado, flexionar y extender las piernas de forma alterna y coordinada sin contener la respiración."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Flexo-extensión alterna de piernas tumbado"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :EnSuelo ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Abdomen,
+        :Piernas .
+
+:PesasTobillo a :Material,
+        owl:NamedIndividual ;
+    :nombre "Pesas de tobillo"^^xsd:string .
+
+:Petanca a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Deporte suave y social adecuado para mayores con limitaciones leves."^^xsd:string ;
+    :duracion_bloque 25 ;
+    :fuente "Ayuntamiento de Madrid"^^xsd:string ;
+    :met "2.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Petanca"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :Brazos,
+        :CuerpoCompleto .
+
+:PosicionSemitandem a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "Con apoyo en la silla, colocar un pie delante del otro (medio pie o talón con punta) y mantener la posición."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Ejercicio físico es salud"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Posición tándem y semitándem"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :Piernas,
+        :Tobillos .
+
+:ProtesisCadera a :SituacionFuncional,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 15 ;
+    :contraindica :FlexionCaderaProfunda,
+        :RotacionCadera ;
+    :deteccion "abstraccion"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Prótesis de cadera"^^xsd:string ;
+    :objetivo_secundario :Fuerza ;
+    :precauciones "No cruce las piernas ni doble la cadera más de 90 grados; consulte con su traumatólogo antes de ejercitar las piernas."^^xsd:string .
+
+:Puente a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Tumbado boca arriba con las rodillas dobladas, subir la cadera separando los glúteos del suelo y bajar."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Puente de glúteos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :EnSuelo ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Cadera,
+        :Espalda .
+
+:RemoBanda a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Sentado, con la banda sujeta delante, tirar de ella llevando los codos atrás y juntando las escápulas."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Remo con banda elástica"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :BandaElastica,
+        :Silla ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Brazos,
+        :Espalda .
+
+:RespiracionBrazos a :EjercicioRespiratorio,
+        owl:NamedIndividual ;
+    :descripcion "Subir los brazos cogiendo aire y bajarlos soltándolo despacio, coordinando el movimiento con la respiración."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Respiración con elevación de brazos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad,
+        :Resistencia ;
+    :trabaja_parte :Hombros,
+        :Pecho .
+
+:RetinopatiaDiabetica a :EnfermedadMetabolica,
+        owl:NamedIndividual ;
+    :aerobico_antes_fuerza "no"^^xsd:string ;
+    :borg_maximo 13 ;
+    :contraindica :AltaIntensidad,
+        :AltoImpacto,
+        :CabezaBaja,
+        :EsfuerzoIsometrico ;
+    :deteccion "complicacion-diabetes"^^xsd:string ;
+    :dias_recomendados 3 ;
+    :ejercicio_intermitente "no"^^xsd:string ;
+    :nombre "Retinopatía diabética"^^xsd:string ;
+    :precauciones "Evite movimientos bruscos de cabeza, saltos y esfuerzos que suban mucho la tensión; consulte con su oftalmólogo."^^xsd:string .
+
+:RotacionDobleCadera a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Boca arriba con las rodillas dobladas y juntas, dejarlas caer hacia un lado y después al otro."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Rotación doble de cadera"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :EnSuelo,
+        :RotacionCadera ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Cadera,
+        :Espalda .
+
+:RotacionHombrosSuelo a :EjercicioFlexibilidad,
+        owl:NamedIndividual ;
+    :descripcion "Tumbado con los codos doblados en ángulo recto, girar los brazos hacia la cabeza y hacia la cadera."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Rotación de hombros tumbado"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :EnSuelo ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Hombros .
+
+:RotacionesCadera a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Tocar con una mano el tobillo contrario, alternando ambos lados."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Rotaciones de cadera"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :tiene_caracteristica :FlexionCaderaProfunda,
+        :FlexionTronco ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Cadera,
+        :Espalda .
+
+:RotadoresHombro a :EjercicioCalentamiento,
+        owl:NamedIndividual ;
+    :descripcion "Un brazo por arriba y otro por abajo para unir las manos a la espalda (con una toalla o pica si no se llega)."^^xsd:string ;
+    :duracion_bloque 1 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "1.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Rotadores de hombro"^^xsd:string ;
+    :por_cada_lado "si"^^xsd:string ;
+    :trabaja_objetivo :Flexibilidad ;
+    :trabaja_parte :Hombros .
+
+:Senderismo a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Caminar por el campo a ritmo moderado y en grupo."^^xsd:string ;
+    :duracion_bloque 40 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "5.0"^^xsd:float ;
+    :nivel_minimo :Mantenimiento ;
+    :nombre "Senderismo"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :tiene_caracteristica :MarchaProlongada,
+        :RiesgoCaida ;
+    :trabaja_objetivo :Fuerza,
+        :Resistencia ;
+    :trabaja_parte :Piernas .
+
+:SentadillaParcial a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "De pie con las piernas a la anchura de la cadera, flexionar como para sentarse y volver a subir."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Sentadilla parcial"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :tiene_caracteristica :CargaArticular ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Cadera,
+        :Piernas .
+
+:SubirEscaleras a :EjercicioAerobico,
+        owl:NamedIndividual ;
+    :descripcion "Subir y bajar un tramo de escaleras con moderación, agarrado a la barandilla."^^xsd:string ;
+    :duracion_bloque 10 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "4.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Subir y bajar escaleras"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Escaleras ;
+    :tiene_caracteristica :CargaArticular ;
+    :trabaja_objetivo :Fuerza,
+        :Resistencia ;
+    :trabaja_parte :Piernas .
+
+:TenisDobles a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Tenis por parejas controlando la intensidad del juego."^^xsd:string ;
+    :duracion_bloque 40 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "5.0"^^xsd:float ;
+    :nivel_minimo :Mantenimiento ;
+    :nombre "Tenis (dobles)"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :tiene_caracteristica :AltaIntensidad,
+        :AltoImpacto ;
+    :trabaja_objetivo :Resistencia ;
+    :trabaja_parte :CuerpoCompleto .
+
+:TransferenciaPeso a :EjercicioEquilibrio,
+        owl:NamedIndividual ;
+    :descripcion "De pie junto a una silla, pasar el peso del cuerpo de una pierna a otra despacio."^^xsd:string ;
+    :duracion_bloque 3 ;
+    :fuente "Ejercicio físico es salud"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Transferencias de peso"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Equilibrio ;
+    :trabaja_parte :Piernas .
+
+:TrapeciosCandelabro a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Con los brazos en candelabro, juntarlos por delante de la cara y llevarlos atrás sin pasar la línea de los hombros."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía HRU Málaga (cardiopatía)"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Brazos en candelabro (trapecios)"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Mancuernas ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :Espalda,
+        :Hombros .
+
+:YogaSuave a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Posturas y estiramientos guiados con control de la respiración."^^xsd:string ;
+    :duracion_bloque 30 ;
+    :fuente "Ejercicio físico es salud"^^xsd:string ;
+    :met "2.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Yoga o pilates suave"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Colchoneta ;
+    :tiene_caracteristica :CabezaBaja,
+        :EnSuelo ;
+    :trabaja_objetivo :Equilibrio,
+        :Flexibilidad,
+        :Fuerza ;
+    :trabaja_parte :CuerpoCompleto .
+
+:actividad a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:comment "Ejercicio o actividad del catálogo."@es ;
+    rdfs:domain :EjercicioProgramado ;
+    rdfs:range :ActividadFisica .
+
+:aerobico_antes_fuerza a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "'si' si las guías piden hacer el trabajo aeróbico antes que el de fuerza."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range xsd:string .
+
+:altura a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Altura en cm."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:integer .
+
+:beneficio a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Para qué sirve trabajar este objetivo."@es ;
+    rdfs:domain :Objetivo ;
+    rdfs:range xsd:string .
+
+:borg_esfuerzo_test a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Esfuerzo percibido (Borg 6-20) tras subir dos pisos o caminar 10 minutos rápido."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:integer .
+
+:borg_max a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Esfuerzo percibido máximo en la parte principal (Borg 6-20)."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:borg_maximo a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Esfuerzo percibido máximo (escala de Borg 6-20) recomendado con esta condición."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range xsd:integer .
+
+:borg_min a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Esfuerzo percibido mínimo en la parte principal (Borg 6-20)."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:borg_objetivo_max a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Esfuerzo percibido máximo en la parte principal."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:integer .
+
+:borg_objetivo_min a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Esfuerzo percibido mínimo en la parte principal."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:integer .
+
+:caidas_ultimo_anyo a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Número de caídas en los últimos 12 meses."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:integer .
+
+:contraindica a owl:ObjectProperty ;
+    rdfs:comment "Características de ejercicio que la condición desaconseja."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range :Restriccion .
+
+:descripcion a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Cómo se realiza la actividad, según las guías."@es ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( :ActividadFisica :Restriccion ) ] ;
+    rdfs:range xsd:string .
+
+:deteccion a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Cómo la detecta el sistema: 'pregunta' (lista de enfermedades), 'complicacion-diabetes' (pregunta condicionada) o 'abstraccion' (se deduce de otros datos)."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range xsd:string .
+
+:dia_semana a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Día de la semana (lunes...domingo)."@es ;
+    rdfs:domain :Sesion ;
+    rdfs:range xsd:string .
+
+:dias_activos a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Días por semana con al menos 30 minutos de actividad física."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:integer .
+
+:dias_base a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Días de ejercicio por semana de referencia para el nivel."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:dias_disponibles a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Días por semana que puede dedicar (3-7)."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:integer .
+
+:dias_recomendados a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Número mínimo de días semanales de actividad que aconsejan las guías para esta condición."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range xsd:integer .
+
+:dias_semana a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Número de sesiones semanales."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:integer .
+
+:dispone_material a owl:ObjectProperty ;
+    rdfs:comment "Material que la persona tiene a su alcance."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range :Material .
+
+:duracion_base a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Minutos por sesión de referencia para el nivel."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:duracion_bloque a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Minutos aproximados que ocupa en la sesión (con sus series o repeticiones)."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range xsd:integer .
+
+:duracion_sesion a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Duración objetivo de cada sesión en minutos."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:integer .
+
+:duracion_total a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Minutos totales de la sesión."@es ;
+    rdfs:domain :Sesion ;
+    rdfs:range xsd:integer .
+
+:edad a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Edad en años."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:integer .
+
+:ejercicio_intermitente a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "'si' si el ejercicio aeróbico debe fraccionarse en bloques cortos con descansos."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range xsd:string .
+
+:enfoque a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Tipo de sesión: A (fuerza tren inferior), B (fuerza tren superior y tronco) o C (equilibrio, flexibilidad y actividad)."@es ;
+    rdfs:domain :Sesion ;
+    rdfs:range xsd:string .
+
+:fase a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "calentamiento, principal o vuelta-calma."@es ;
+    rdfs:domain :EjercicioProgramado ;
+    rdfs:range xsd:string .
+
+:fc_maxima a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Frecuencia cardiaca máxima estimada (Tanaka: 208 - 0,7·edad)."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:integer .
+
+:fc_objetivo_max a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Límite superior de la frecuencia cardiaca de entrenamiento."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:integer .
+
+:fc_objetivo_min a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Límite inferior de la frecuencia cardiaca de entrenamiento."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:integer .
+
+:fuente a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Documento de expertos de donde se ha extraído."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range xsd:string .
+
+:imc a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Índice de masa corporal calculado."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:float .
+
+:intensidad_prog a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Indicación de intensidad (Borg, frecuencia cardiaca o carga)."@es ;
+    rdfs:domain :EjercicioProgramado ;
+    rdfs:range xsd:string .
+
+:justificacion a owl:DatatypeProperty ;
+    rdfs:comment "Explicaciones de las decisiones tomadas."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range xsd:string .
+
+:met a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Gasto energético aproximado en METs (Tabla IV de la guía de riesgo cardiovascular)."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range xsd:float .
+
+:minutos_disponibles a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Minutos máximos por sesión (30-90)."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:integer .
+
+:minutos_prog a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Minutos asignados."@es ;
+    rdfs:domain :EjercicioProgramado ;
+    rdfs:range xsd:integer .
+
+:movilidad a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "independiente, limitada o muy-limitada."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:string .
+
+:nivel_minimo a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:comment "Nivel de programa a partir del cual se puede proponer la actividad."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range :NivelPrograma .
+
+:nivel_programa a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:comment "Nivel del programa."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range :NivelPrograma .
+
+:nombre a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Nombre legible."@es ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( :ActividadFisica :Condicion :Objetivo :Restriccion :Material :ParteCuerpo :NivelPrograma :Persona ) ] ;
+    rdfs:range xsd:string .
+
+:numero_dia a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Orden de la sesión en la semana."@es ;
+    rdfs:domain :Sesion ;
+    rdfs:range xsd:integer .
+
+:objetivo_prioritario a owl:ObjectProperty ;
+    rdfs:comment "Objetivos que la condición hace imprescindible trabajar (peso alto en la asociación heurística)."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range :Objetivo .
+
+:objetivo_secundario a owl:ObjectProperty ;
+    rdfs:comment "Objetivos que la condición aconseja trabajar (peso medio)."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range :Objetivo .
+
+:orden a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "1 inicial, 2 mejora, 3 mantenimiento."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:orden_en_sesion a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Posición dentro de la sesión."@es ;
+    rdfs:domain :EjercicioProgramado ;
+    rdfs:range xsd:integer .
+
+:padece a owl:ObjectProperty ;
+    rdfs:comment "Enfermedades y situaciones funcionales de la persona."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range :Condicion .
+
+:peso a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Peso en kg."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:float .
+
+:por_cada_lado a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "'si' si las repeticiones se hacen con cada brazo o pierna."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range xsd:string .
+
+:porcentaje_fc_max a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Porcentaje máximo de la frecuencia cardiaca máxima."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:porcentaje_fc_min a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Porcentaje mínimo de la frecuencia cardiaca máxima."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:precauciones a owl:DatatypeProperty ;
+    rdfs:comment "Precauciones que se deben comunicar a la persona."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range xsd:string .
+
+:prefiere_actividad a owl:ObjectProperty ;
+    rdfs:comment "Actividades que le gustan."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range :ActividadFisica .
+
+:programa_de a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:comment "Persona a la que va dirigido."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range :Persona .
+
+:recomienda_actividad a owl:ObjectProperty ;
+    rdfs:comment "Actividades especialmente indicadas para la condición."@es ;
+    rdfs:domain :Condicion ;
+    rdfs:range :ActividadFisica .
+
+:repeticiones_max a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Repeticiones máximas por serie de fuerza."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:repeticiones_min a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Repeticiones mínimas por serie de fuerza."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:repeticiones_prog a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Repeticiones o segundos por serie."@es ;
+    rdfs:domain :EjercicioProgramado ;
+    rdfs:range xsd:string .
+
+:requiere_material a owl:ObjectProperty ;
+    rdfs:comment "Material imprescindible para hacer la actividad."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range :Material .
+
+:segundos_estiramiento a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Segundos que se mantiene cada estiramiento."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:series a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Series por ejercicio de fuerza."@es ;
+    rdfs:domain :NivelPrograma ;
+    rdfs:range xsd:integer .
+
+:series_prog a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Series (0 si es por tiempo)."@es ;
+    rdfs:domain :EjercicioProgramado ;
+    rdfs:range xsd:integer .
+
+:sexo a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "hombre o mujer."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:string .
+
+:tiempo_ejercicio a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "Tiempo que lleva haciendo ejercicio regular: nunca, menos-6-meses o mas-6-meses."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range xsd:string .
+
+:tiene_caracteristica a owl:ObjectProperty ;
+    rdfs:comment "Características de riesgo de la actividad."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range :Restriccion .
+
+:tiene_ejercicio a owl:ObjectProperty ;
+    rdfs:comment "Ejercicios de la sesión, ordenados."@es ;
+    rdfs:domain :Sesion ;
+    rdfs:range :EjercicioProgramado .
+
+:tiene_nivel a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:comment "Nivel de programa asignado por el sistema."@es ;
+    rdfs:domain :Persona ;
+    rdfs:range :NivelPrograma .
+
+:tiene_sesion a owl:ObjectProperty ;
+    rdfs:comment "Sesiones del programa semanal."@es ;
+    rdfs:domain :Programa ;
+    rdfs:range :Sesion .
+
+:trabaja_objetivo a owl:ObjectProperty ;
+    rdfs:comment "Capacidades físicas que mejora la actividad."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range :Objetivo .
+
+:trabaja_parte a owl:ObjectProperty ;
+    rdfs:comment "Zonas del cuerpo que trabaja la actividad."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range :ParteCuerpo .
+
+:uso_especifico a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "'si' si es una actividad terapéutica que solo se propone cuando la recomienda alguna condición de la persona."@es ;
+    rdfs:domain :ActividadFisica ;
+    rdfs:range xsd:string .
+
+:zona a owl:DatatypeProperty,
+        owl:FunctionalProperty ;
+    rdfs:comment "superior, inferior, tronco, global o especifica. Sirve para no trabajar la fuerza del mismo grupo dos días seguidos."@es ;
+    rdfs:domain :ParteCuerpo ;
+    rdfs:range xsd:string .
+
+:BandaElastica a :Material,
+        owl:NamedIndividual ;
+    :nombre "Banda elástica"^^xsd:string .
+
+:Bicicleta a :Material,
+        owl:NamedIndividual ;
+    :nombre "Bicicleta de exterior"^^xsd:string .
+
+:BicicletaEstatica a :Material,
+        owl:NamedIndividual ;
+    :nombre "Bicicleta estática"^^xsd:string .
+
+:Escaleras a :Material,
+        owl:NamedIndividual ;
+    :nombre "Escaleras"^^xsd:string .
+
+:Kegel a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Contraer los músculos del suelo pélvico 5 segundos y relajarlos otros 5, sentado o tumbado."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Ejercicios de suelo pélvico (Kegel)"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Fuerza ;
+    :trabaja_parte :SueloPelvico ;
+    :uso_especifico "si"^^xsd:string .
+
+:PalosGolf a :Material,
+        owl:NamedIndividual ;
+    :nombre "Equipo y campo de golf"^^xsd:string .
+
+:SueloPelvico a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Suelo pélvico"^^xsd:string ;
+    :zona "especifica"^^xsd:string .
+
+:Toalla a :Material,
+        owl:NamedIndividual ;
+    :nombre "Toalla"^^xsd:string .
+
+:BaileAdaptado a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Moverse al compás de música de ritmo moderado; mejora coordinación, memoria y capacidad cardiovascular."^^xsd:string ;
+    :duracion_bloque 25 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "4.5"^^xsd:float ;
+    :nivel_minimo :Mejora ;
+    :nombre "Baile o aeróbic adaptado"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Equilibrio,
+        :Resistencia ;
+    :trabaja_parte :CuerpoCompleto .
+
+:Cuello a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Cuello"^^xsd:string ;
+    :zona "superior"^^xsd:string .
+
+:EjercicioRespiratorio a owl:Class ;
+    rdfs:comment "Ejercicio de control de la respiración, útil en la vuelta a la calma y en enfermedades respiratorias."@es ;
+    rdfs:subClassOf :Ejercicio .
+
+:EnfermedadNeuropsicologica a owl:Class ;
+    rdfs:comment "Alteraciones del estado de ánimo o de las funciones cognitivas."@es ;
+    rdfs:subClassOf :Enfermedad .
+
+:EnfermedadOtra a owl:Class ;
+    rdfs:comment "Otras enfermedades crónicas citadas por las fuentes (renal, urinaria...)."@es ;
+    rdfs:subClassOf :Enfermedad .
+
+:EnfermedadRespiratoria a owl:Class ;
+    rdfs:comment "Enfermedades crónicas del aparato respiratorio."@es ;
+    rdfs:subClassOf :Enfermedad .
+
+:PaseoCorto a :EjercicioAerobico,
+        owl:NamedIndividual ;
+    :descripcion "Varios paseos cortos al día con bastón, andador o acompañante, sin llegar a cansarse."^^xsd:string ;
+    :duracion_bloque 10 ;
+    :fuente "Ayuntamiento de Madrid"^^xsd:string ;
+    :met "2.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Paseos cortos con ayuda"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Equilibrio,
+        :Resistencia ;
+    :trabaja_parte :Piernas ;
+    :uso_especifico "si"^^xsd:string .
+
+:Piscina a :Material,
+        owl:NamedIndividual ;
+    :nombre "Acceso a piscina"^^xsd:string .
+
+:RespiracionDiafragmatica a :EjercicioRespiratorio,
+        owl:NamedIndividual ;
+    :descripcion "Sentado, coger aire por la nariz hinchando el abdomen y soltarlo despacio por la boca con los labios fruncidos."^^xsd:string ;
+    :duracion_bloque 2 ;
+    :fuente "Sentido común (validado con el experto simulado)"^^xsd:string ;
+    :met "1.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Respiración diafragmática"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Resistencia ;
+    :trabaja_parte :Abdomen ;
+    :uso_especifico "si"^^xsd:string .
+
+:RotacionCadera a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Cruzar las piernas o rotar la cadera hacia dentro."^^xsd:string ;
+    :nombre "Rotación o cruce de cadera"^^xsd:string .
+
+:CaminarIntervalos a :EjercicioAerobico,
+        owl:NamedIndividual ;
+    :descripcion "Caminar a ritmo moderado en 2-3 bloques de 8-10 minutos con 2-3 minutos de descanso entre ellos."^^xsd:string ;
+    :duracion_bloque 20 ;
+    :fuente "Ejercicio físico es salud"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Caminar en bloques de 8-10 minutos"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Resistencia ;
+    :trabaja_parte :Piernas .
+
+:EnfermedadCardiovascular a owl:Class ;
+    rdfs:comment "Enfermedades del corazón y de los vasos sanguíneos."@es ;
+    rdfs:subClassOf :Enfermedad .
+
+:LevantarseSilla a :EjercicioFuerza,
+        owl:NamedIndividual ;
+    :descripcion "Sentado en una silla sin brazos, levantarse despacio usando las manos si hace falta y volver a sentarse."^^xsd:string ;
+    :duracion_bloque 4 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Levantarse y sentarse de una silla"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Silla ;
+    :trabaja_objetivo :Equilibrio,
+        :Fuerza ;
+    :trabaja_parte :Cadera,
+        :Piernas .
+
+:Aquagym a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Ejercicios aeróbicos guiados dentro del agua, con menor impacto articular."^^xsd:string ;
+    :duracion_bloque 30 ;
+    :fuente "Guía riesgo cardiovascular SEH-LELHA"^^xsd:string ;
+    :met "4.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Aquagym"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Piscina ;
+    :trabaja_objetivo :Flexibilidad,
+        :Resistencia ;
+    :trabaja_parte :CuerpoCompleto .
+
+:CabezaBaja a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Posturas con la cabeza por debajo del corazón."^^xsd:string ;
+    :nombre "Cabeza baja"^^xsd:string .
+
+:EnfermedadMusculoesqueletica a owl:Class ;
+    rdfs:comment "Enfermedades de huesos, articulaciones y músculos."@es ;
+    rdfs:subClassOf :Enfermedad .
+
+:FlexionCaderaProfunda a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Doblar la cadera más de 90 grados."^^xsd:string ;
+    :nombre "Flexión profunda de cadera"^^xsd:string .
+
+:Pecho a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Pecho"^^xsd:string ;
+    :zona "superior"^^xsd:string .
+
+:SituacionFuncional a owl:Class ;
+    rdfs:comment "Circunstancia física que no es una enfermedad pero condiciona el ejercicio (caídas previas, movilidad reducida, prótesis, fragilidad)."@es ;
+    rdfs:subClassOf :Condicion .
+
+:TaiChi a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Gimnasia suave que combina resistencia y equilibrio; eficaz para reducir las caídas."^^xsd:string ;
+    :duracion_bloque 25 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.0"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Tai chi"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :trabaja_objetivo :Equilibrio,
+        :Flexibilidad,
+        :Resistencia ;
+    :trabaja_parte :CuerpoCompleto .
+
+:Abdomen a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Abdomen"^^xsd:string ;
+    :zona "tronco"^^xsd:string .
+
+:EnfermedadMetabolica a owl:Class ;
+    rdfs:comment "Alteraciones del metabolismo (glucosa, grasas, peso corporal)."@es ;
+    rdfs:subClassOf :Enfermedad .
+
+:EsfuerzoIsometrico a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Contracción mantenida o con apnea (maniobra de Valsalva) que eleva la tensión arterial."^^xsd:string ;
+    :nombre "Esfuerzo isométrico"^^xsd:string .
+
+:MarchaProlongada a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Caminar de forma autónoma más de 20 minutos seguidos."^^xsd:string ;
+    :nombre "Marcha prolongada"^^xsd:string .
+
+:TorsionTronco a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Rotación amplia o brusca de la columna."^^xsd:string ;
+    :nombre "Torsión de tronco"^^xsd:string .
+
+:CargaArticular a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Carga elevada sobre rodillas y caderas (escaleras, sentadillas)."^^xsd:string ;
+    :nombre "Carga articular"^^xsd:string .
+
+:Ejercicio a owl:Class ;
+    rdfs:comment "Ejercicio físico planificado y estructurado que se describe en las guías de los expertos."@es ;
+    rdfs:subClassOf :ActividadFisica .
+
+:EjercicioAerobico a owl:Class ;
+    rdfs:comment "Ejercicio de resistencia cardiorrespiratoria que moviliza grandes grupos musculares de forma continuada."@es ;
+    rdfs:subClassOf :Ejercicio .
+
+:Enfermedad a owl:Class ;
+    rdfs:comment "Enfermedad crónica que afecta a la elección de los ejercicios."@es ;
+    rdfs:subClassOf :Condicion .
+
+:EquilibrioAvanzado a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Ejercicio de equilibrio sin sujeción o con los ojos cerrados."^^xsd:string ;
+    :nombre "Equilibrio avanzado"^^xsd:string .
+
+:FlexionTronco a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Flexión anterior de la columna con carga (abdominales)."^^xsd:string ;
+    :nombre "Flexión de tronco"^^xsd:string .
+
+:Mancuernas a :Material,
+        owl:NamedIndividual ;
+    :nombre "Mancuernas o botellas de agua/arena"^^xsd:string .
+
+:Mantenimiento a :NivelPrograma,
+        owl:NamedIndividual ;
+    :borg_max 14 ;
+    :borg_min 12 ;
+    :dias_base 5 ;
+    :duracion_base 60 ;
+    :nombre "Mantenimiento"^^xsd:string ;
+    :orden 3 ;
+    :porcentaje_fc_max 80 ;
+    :porcentaje_fc_min 65 ;
+    :repeticiones_max 15 ;
+    :repeticiones_min 10 ;
+    :segundos_estiramiento 30 ;
+    :series 3 .
+
+:RiesgoCaida a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Actividad con riesgo propio de caída (bicicleta de exterior, terreno irregular)."^^xsd:string ;
+    :nombre "Riesgo de caída"^^xsd:string .
+
+:Sesion a owl:Class ;
+    rdfs:comment "Sesión diaria del programa, con calentamiento, parte principal y vuelta a la calma."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:Natacion a :ActividadDeportiva,
+        owl:NamedIndividual ;
+    :descripcion "Nadar a ritmo suave. El agua descarga las articulaciones; muy indicada en artrosis."^^xsd:string ;
+    :duracion_bloque 30 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "4.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Natación suave"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :Piscina ;
+    :trabaja_objetivo :Flexibilidad,
+        :Fuerza,
+        :Resistencia ;
+    :trabaja_parte :CuerpoCompleto .
+
+:ApoyoMonopodal a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Mantenerse sobre una sola pierna, aunque sea con apoyo de las manos."^^xsd:string ;
+    :nombre "Apoyo sobre una pierna"^^xsd:string .
+
+:CaminarRitmo a :EjercicioAerobico,
+        owl:NamedIndividual ;
+    :descripcion "Caminar con la espalda recta y la cabeza alineada a un ritmo que permita hablar. Actividad aeróbica más accesible y de menor riesgo."^^xsd:string ;
+    :duracion_bloque 20 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Caminar a paso ligero"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :tiene_caracteristica :MarchaProlongada ;
+    :trabaja_objetivo :Resistencia ;
+    :trabaja_parte :CuerpoCompleto,
+        :Piernas .
+
+:Colchoneta a :Material,
+        owl:NamedIndividual ;
+    :nombre "Colchoneta"^^xsd:string .
+
+:EjercicioEquilibrio a owl:Class ;
+    rdfs:comment "Ejercicio lento para mejorar la estabilidad y prevenir caídas."@es ;
+    rdfs:subClassOf :Ejercicio .
+
+:EjercicioProgramado a owl:Class ;
+    rdfs:comment "Ejercicio o actividad concreta dentro de una sesión, con su dosificación (series, repeticiones, minutos, intensidad)."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:Espalda a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Espalda"^^xsd:string ;
+    :zona "tronco"^^xsd:string .
+
+:Brazos a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Brazos"^^xsd:string ;
+    :zona "superior"^^xsd:string .
+
+:EnSuelo a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Obliga a tumbarse y levantarse del suelo."^^xsd:string ;
+    :nombre "En el suelo"^^xsd:string .
+
+:Objetivo a owl:Class ;
+    rdfs:comment "Capacidad física que trabaja un ejercicio: resistencia, fuerza, equilibrio o flexibilidad."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:AltaIntensidad a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Esfuerzo vigoroso (más de 6 METs) o actitud competitiva."^^xsd:string ;
+    :nombre "Alta intensidad"^^xsd:string .
+
+:BicicletaEstaticaEj a :EjercicioAerobico,
+        owl:NamedIndividual ;
+    :descripcion "Pedalear a ritmo propio con resistencia baja. Alternativa sin impacto y sin riesgo de caída."^^xsd:string ;
+    :duracion_bloque 15 ;
+    :fuente "Guía Caja Madrid / SEGG"^^xsd:string ;
+    :met "3.5"^^xsd:float ;
+    :nivel_minimo :Inicial ;
+    :nombre "Bicicleta estática"^^xsd:string ;
+    :por_cada_lado "no"^^xsd:string ;
+    :requiere_material :BicicletaEstatica ;
+    :trabaja_objetivo :Resistencia ;
+    :trabaja_parte :Piernas .
+
+:Tobillos a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Tobillos y pies"^^xsd:string ;
+    :zona "inferior"^^xsd:string .
+
+:ActividadDeportiva a owl:Class ;
+    rdfs:comment "Deporte o actividad recreativa indicada para mayores que puede sustituir o complementar a los ejercicios (natación, golf, tai chi...)."@es ;
+    rdfs:subClassOf :ActividadFisica .
+
+:Cadera a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Cadera y glúteos"^^xsd:string ;
+    :zona "inferior"^^xsd:string .
+
+:CuerpoCompleto a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Cuerpo completo"^^xsd:string ;
+    :zona "global"^^xsd:string .
+
+:Programa a owl:Class ;
+    rdfs:comment "Solución del sistema: programa semanal de sesiones adaptado a la persona."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:EjercicioCalentamiento a owl:Class ;
+    rdfs:comment "Ejercicio de movilidad articular suave que inicia la sesión (inicio suave)."@es ;
+    rdfs:subClassOf :Ejercicio .
+
+:EjercicioFlexibilidad a owl:Class ;
+    rdfs:comment "Estiramiento mantenido que aumenta la amplitud de movimiento. Se usa en la vuelta a la calma."@es ;
+    rdfs:subClassOf :Ejercicio .
+
+:Hombros a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Hombros"^^xsd:string ;
+    :zona "superior"^^xsd:string .
+
+:Condicion a owl:Class ;
+    rdfs:comment "Circunstancia de salud de la persona que modifica la recomendación de ejercicio."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:Material a owl:Class ;
+    rdfs:comment "Elemento necesario para hacer un ejercicio (silla, mancuernas, colchoneta, piscina...)."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:ParteCuerpo a owl:Class ;
+    rdfs:comment "Zona corporal que trabaja un ejercicio. Permite alternar grupos musculares entre días."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:AltoImpacto a :Restriccion,
+        owl:NamedIndividual ;
+    :descripcion "Carrera, saltos o golpes repetidos sobre las articulaciones."^^xsd:string ;
+    :nombre "Alto impacto"^^xsd:string .
+
+:ActividadFisica a owl:Class ;
+    rdfs:comment "Cualquier ejercicio o actividad que puede formar parte de una sesión del programa."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:Mejora a :NivelPrograma,
+        owl:NamedIndividual ;
+    :borg_max 13 ;
+    :borg_min 12 ;
+    :dias_base 4 ;
+    :duracion_base 50 ;
+    :nombre "Mejora"^^xsd:string ;
+    :orden 2 ;
+    :porcentaje_fc_max 70 ;
+    :porcentaje_fc_min 60 ;
+    :repeticiones_max 12 ;
+    :repeticiones_min 10 ;
+    :segundos_estiramiento 20 ;
+    :series 2 .
+
+:NivelPrograma a owl:Class ;
+    rdfs:comment "Nivel del programa de ejercicio según el tiempo que la persona lleva haciendo ejercicio: inicial, mejora o mantenimiento."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:Persona a owl:Class ;
+    rdfs:comment "Persona mayor de 65 años para la que se genera el programa."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:Restriccion a owl:Class ;
+    rdfs:comment "Característica de riesgo de un ejercicio que puede estar contraindicada por una condición (alto impacto, esfuerzo isométrico...)."@es ;
+    rdfs:subClassOf owl:Thing .
+
+:Silla a :Material,
+        owl:NamedIndividual ;
+    :nombre "Silla o mesa estable"^^xsd:string .
+
+:EjercicioFuerza a owl:Class ;
+    rdfs:comment "Ejercicio de fortalecimiento muscular con el propio peso, pesas o banda elástica."@es ;
+    rdfs:subClassOf :Ejercicio .
+
+:Equilibrio a :Objetivo,
+        owl:NamedIndividual ;
+    :beneficio "Mejora la estabilidad y la marcha; reduce las caídas y las fracturas."^^xsd:string ;
+    :nombre "Equilibrio"^^xsd:string .
+
+:Piernas a :ParteCuerpo,
+        owl:NamedIndividual ;
+    :nombre "Piernas"^^xsd:string ;
+    :zona "inferior"^^xsd:string .
+
+:Resistencia a :Objetivo,
+        owl:NamedIndividual ;
+    :beneficio "Mejora la función cardiovascular y respiratoria, baja la tensión arterial, la glucosa y el colesterol."^^xsd:string ;
+    :nombre "Resistencia"^^xsd:string .
+
+:Flexibilidad a :Objetivo,
+        owl:NamedIndividual ;
+    :beneficio "Mantiene la amplitud de movimiento necesaria para las actividades de la vida diaria."^^xsd:string ;
+    :nombre "Flexibilidad"^^xsd:string .
+
+:Fuerza a :Objetivo,
+        owl:NamedIndividual ;
+    :beneficio "Frena la pérdida de masa muscular, mantiene la autonomía, previene osteoporosis y caídas."^^xsd:string ;
+    :nombre "Fuerza"^^xsd:string .
+
+:Inicial a :NivelPrograma,
+        owl:NamedIndividual ;
+    :borg_max 12 ;
+    :borg_min 10 ;
+    :dias_base 3 ;
+    :duracion_base 35 ;
+    :nombre "Inicial"^^xsd:string ;
+    :orden 1 ;
+    :porcentaje_fc_max 60 ;
+    :porcentaje_fc_min 50 ;
+    :repeticiones_max 10 ;
+    :repeticiones_min 8 ;
+    :segundos_estiramiento 15 ;
+    :series 1 .
+

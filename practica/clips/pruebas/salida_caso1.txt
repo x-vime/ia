@@ -1,0 +1,301 @@
+==============================================================================
+  SISTEMA EXPERTO DE PROGRAMAS DE EJERCICIO FÍSICO PARA PERSONAS MAYORES
+  Basado en las guías de la SEGG, el Ayuntamiento de Madrid, el HRU de Málaga,
+  la SEH-LELHA y 'Ejercicio físico es salud'.
+==============================================================================
+Responda a las preguntas escribiendo el número o el valor que se pide.
+--- DATOS PERSONALES ---
+Nombre: Carmen
+Edad (años) [65-110]: 72
+Sexo:
+   1. hombre
+   2. mujer
+  Opción [1-2]: 2
+Peso (kg) [30-250]: 78
+Altura (cm) [120-220]: 158
+--- SEGURIDAD ---
+¿Tiene ACTUALMENTE alguna de estas situaciones?
+   0. Ninguna
+   1. Dolor u opresión en el pecho en reposo o angina que ha empeorado
+   2. Infarto, cirugía cardiaca o embolia en el último mes
+   3. Fiebre, gripe o una infección aguda
+   4. Mareos, desmayos o palpitaciones en reposo en los últimos días
+   5. Tensión arterial en reposo por encima de 160/100 sin controlar
+  Escriba los números separados por espacios: 0
+--- ENFERMEDADES CRÓNICAS ---
+¿Qué enfermedades le ha diagnosticado su médico?
+   0. Ninguna
+   1. Cardiopatía isquémica (angina estable o infarto antiguo)
+   2. Hipertensión arterial controlada
+   3. Insuficiencia cardiaca estable
+   4. Diabetes tipo 2
+   5. Colesterol alto (dislipemia)
+   6. Artritis reumatoide
+   7. Artrosis
+   8. Dolor lumbar crónico o hernia discal
+   9. Osteoporosis
+   10. Depresión o ansiedad
+   11. Deterioro cognitivo leve
+   12. Incontinencia urinaria
+   13. Insuficiencia renal crónica
+   14. Asma
+   15. Enfermedad pulmonar obstructiva crónica (EPOC)
+  Escriba los números separados por espacios: 2 4
+La diabetes, ¿le ha producido alguna de estas complicaciones?
+   0. Ninguna
+   1. Neuropatía periférica (pérdida de sensibilidad en los pies)
+   2. Retinopatía diabética
+  Escriba los números separados por espacios: 0
+--- SITUACIÓN FUNCIONAL ---
+¿Cuántas veces se ha caído en los últimos 12 meses? [0-50]: 0
+¿Cómo se desplaza habitualmente?
+   1. Sin ayuda, también fuera de casa
+   2. Con alguna limitación (bastón, ayuda ocasional, le cuesta salir solo)
+   3. Necesita andador o la ayuda de otra persona
+  Opción [1-3]: 1
+¿Lleva una prótesis de cadera? (si/no): no
+--- CONDICIÓN FÍSICA ---
+¿Puede levantarse de una silla sin usar los brazos? (si/no): no
+¿Puede mantenerse 10 segundos sobre un pie sin agarrarse? (si/no): no
+¿Cuánto tiempo puede caminar seguido sin parar?
+   1. Menos de 10 minutos
+   2. Entre 10 y 30 minutos
+   3. Más de 30 minutos
+  Opción [1-3]: 2
+Escala de Borg: 6-7 nada de esfuerzo, 9 muy ligero, 11 ligero, 13 algo duro,
+                15 duro, 17 muy duro, 19-20 esfuerzo máximo.
+¿Qué esfuerzo le supone subir dos pisos de escaleras o caminar 10 minutos deprisa? [6-20]: 15
+--- ACTIVIDAD FÍSICA ACTUAL ---
+¿Cuántos días por semana hace al menos 30 minutos de actividad física? [0-7]: 1
+¿Cuánto tiempo lleva haciendo ejercicio de forma regular?
+   1. Nunca o menos de un mes
+   2. Entre 1 y 6 meses
+   3. Más de 6 meses
+  Opción [1-3]: 1
+--- DISPONIBILIDAD Y PREFERENCIAS ---
+¿Cuántos días por semana puede dedicar al ejercicio? [3-7]: 5
+¿Cuántos minutos como máximo por sesión? [30-90]: 45
+¿De qué material dispone? (se supone que tiene una silla estable)
+   0. Ninguna
+   1. Banda elástica
+   2. Bicicleta de exterior
+   3. Bicicleta estática
+   4. Colchoneta
+   5. Escaleras
+   6. Mancuernas o botellas de agua/arena
+   7. Equipo y campo de golf
+   8. Pesas de tobillo
+   9. Acceso a piscina
+   10. Toalla
+  Escriba los números separados por espacios: 6 10
+¿Qué actividades le gustan o le gustaría practicar?
+   0. Ninguna
+   1. Aquagym
+   2. Baile o aeróbic adaptado
+   3. Ciclismo
+   4. Footing suave
+   5. Golf
+   6. Natación suave
+   7. Petanca
+   8. Senderismo
+   9. Tai chi
+   10. Tenis (dobles)
+   11. Yoga o pilates suave
+   12. Bicicleta estática
+   13. Caminar a paso ligero
+  Escriba los números separados por espacios: 9 13
+==============================================================================
+  PROGRAMA DE EJERCICIO PARA Carmen
+==============================================================================
+PERFIL (abstracción de los datos)
+  Edad: 72 años (mayor-joven)   IMC: 31.2 (obesidad)
+  Condición física: baja (1/7 puntos)   Sedentario: si   Riesgo de caídas: medio
+  Condiciones consideradas:
+    - Hipertensión arterial controlada
+    - Diabetes tipo 2
+    - Obesidad (IMC ≥ 30)
+  Nivel del programa: INICIAL   FC máxima estimada (Tanaka): 158 lpm
+OBJETIVOS (peso según la asociación heurística): Resistencia (11), Fuerza (6), Equilibrio (2), Flexibilidad (3)
+CARACTERÍSTICAS DE EJERCICIO QUE SE EVITAN:
+  - Alta intensidad (nivel inicial)
+  - Alto impacto (Obesidad (IMC ≥ 30))
+  - Cabeza baja (Hipertensión arterial controlada)
+  - Carga articular (Obesidad (IMC ≥ 30))
+  - Equilibrio avanzado (nivel inicial)
+  - Esfuerzo isométrico (Hipertensión arterial controlada)
+PARÁMETROS: 5 sesiones por semana de 35 minutos. Intensidad: Borg 10-12, pulso 79-95 lpm.
+  El trabajo aeróbico se divide en bloques cortos con descansos.
+POR QUÉ:
+  - Su IMC es 31.2: se considera obesidad y se tiene en cuenta como una enfermedad más.
+  - Nivel INICIAL: viene de un estilo de vida sedentario, tiene una condición física baja o es frágil.
+  - Riesgo de caídas medio: se refuerza el trabajo de equilibrio.
+  - Se programan al menos 5 días por semana por: Obesidad (IMC ≥ 30).
+  - El aeróbico se hará en bloques cortos con descansos por: Obesidad (IMC ≥ 30).
+------------------------------------------------------------------------------
+SESIÓN 1 - Lunes - fuerza del tren inferior + resistencia (35 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Cruces de brazos -- 6-10 [muy suave (Borg 8-10)]
+    * Diagonal de cuello -- 6-10 [muy suave (Borg 8-10)]
+  Parte principal:
+    * Elevación lateral de pierna -- 8-10 por lado [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Extensión de cadera -- 8-10 por lado [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Flexión de cadera de pie -- 8-10 por lado [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Caminar a paso ligero -- 2 bloques de 6 min con 2 min de descanso [Borg 10-12, pulso 79-95 lpm]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de isquiotibiales de pie -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento lateral sentado -- 3 series x mantener 15 s por lado [tensión suave, sin dolor ni rebotes]
+------------------------------------------------------------------------------
+SESIÓN 2 - Martes - fuerza del tren superior y tronco + resistencia (35 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Elevación de talones -- 6-10 [muy suave (Borg 8-10)]
+    * Extensión de hombros -- 6-10 [muy suave (Borg 8-10)]
+  Parte principal:
+    * Brazos en candelabro (trapecios) -- 8-10 [peso ligero (0,5-1 kg al inicio), Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Aperturas de pectoral -- 8-10 [peso ligero (0,5-1 kg al inicio), Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Elevación lateral de brazos (deltoides) -- 8-10 [peso ligero (0,5-1 kg al inicio), Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Tai chi -- 15 min seguidos [ritmo cómodo y controlado, Borg <= 12]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de muñecas -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento de pantorrillas -- 3 series x mantener 15 s por lado [tensión suave, sin dolor ni rebotes]
+------------------------------------------------------------------------------
+SESIÓN 3 - Miércoles - equilibrio + actividad + flexibilidad (35 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Flexión de hombros -- 6-10 [muy suave (Borg 8-10)]
+    * Giros de cintura -- 6-10 [muy suave (Borg 8-10)]
+  Parte principal:
+    * Apoyo sobre un pie con sujeción -- 2 series x mantener 10 s [con apoyo en la silla]
+    * Posición tándem y semitándem -- 2 series x mantener 10 s [con apoyo en la silla]
+    * Caminar a paso ligero -- 2 bloques de 7 min con 2 min de descanso [Borg 10-12, pulso 79-95 lpm]
+    * Estiramiento de pectorales -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de tobillos -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento de tríceps con toalla -- 3 series x mantener 15 s por lado [tensión suave, sin dolor ni rebotes]
+------------------------------------------------------------------------------
+SESIÓN 4 - Viernes - fuerza del tren inferior + resistencia (35 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Lateralización de cuello -- 6-10 [muy suave (Borg 8-10)]
+    * Lateralización de tronco -- 5-8 por lado [muy suave (Borg 8-10)]
+  Parte principal:
+    * Flexión plantar (ponerse de puntillas) -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Flexión de rodilla de pie -- 8-10 por lado [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Levantarse y sentarse de una silla -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Tai chi -- 15 min seguidos [ritmo cómodo y controlado, Borg <= 12]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de isquiotibiales de pie -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento lateral sentado -- 3 series x mantener 15 s por lado [tensión suave, sin dolor ni rebotes]
+------------------------------------------------------------------------------
+SESIÓN 5 - Sábado - fuerza del tren superior y tronco + resistencia (35 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Movilidad de tobillos sentado -- 6-10 [muy suave (Borg 8-10)]
+    * Rotadores de hombro -- 5-8 por lado [muy suave (Borg 8-10)]
+  Parte principal:
+    * Flexión de bíceps -- 8-10 [peso ligero (0,5-1 kg al inicio), Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Flexiones contra la pared -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Empuje desde los brazos de la silla -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Caminar a paso ligero -- 2 bloques de 6 min con 2 min de descanso [Borg 10-12, pulso 79-95 lpm]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de muñecas -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento de pantorrillas -- 3 series x mantener 15 s por lado [tensión suave, sin dolor ni rebotes]
+==============================================================================
+CÓMO SE HACEN LOS EJERCICIOS DEL PROGRAMA
+==============================================================================
+- Marcha suave en el sitio o paseo lento: Caminar despacio o marcar el paso en el sitio aumentando poco a poco el ritmo.
+- Cruces de brazos: Cruzar los brazos delante del cuerpo y subirlos descruzándolos; bajar cruzando.
+- Diagonal de cuello: Llevar la mirada arriba a la derecha y después abajo a la izquierda; repetir en sentido contrario.
+- Elevación lateral de pierna: Agarrado a una silla, separar la pierna estirada hacia el lado 15-20 cm y bajar despacio.
+- Extensión de cadera: Inclinado unos 45º sobre una mesa o silla, elevar la pierna estirada hacia atrás y bajar despacio.
+- Flexión de cadera de pie: Agarrado a una silla, elevar la rodilla hacia el pecho sin doblar la cintura.
+- Caminar a paso ligero: Caminar con la espalda recta y la cabeza alineada a un ritmo que permita hablar. Actividad aeróbica más accesible y de menor riesgo.
+- Estiramiento de isquiotibiales de pie: Detrás de una silla, agarrado al respaldo, inclinar el cuerpo flexionando las caderas con la espalda recta.
+- Estiramiento lateral sentado: Sentado con la espalda recta, subir un brazo por encima de la cabeza e inclinarse suavemente hacia el lado contrario.
+- Elevación de talones: De pie, con los pies alineados con la cadera, subir y bajar los talones despacio.
+- Extensión de hombros: Entrelazar las manos detrás del cuerpo con los brazos extendidos y separarlas de la espalda.
+- Brazos en candelabro (trapecios): Con los brazos en candelabro, juntarlos por delante de la cara y llevarlos atrás sin pasar la línea de los hombros.
+- Aperturas de pectoral: Brazos a la altura de los hombros con los codos doblados; juntar las pesas por delante y separar.
+- Elevación lateral de brazos (deltoides): Con una pesa en cada mano, subir los brazos estirados hasta la altura de los hombros y bajar.
+- Tai chi: Gimnasia suave que combina resistencia y equilibrio; eficaz para reducir las caídas.
+- Estiramiento de muñecas: Manos juntas en posición de oración; subir los codos hasta que los antebrazos queden paralelos al suelo.
+- Estiramiento de pantorrillas: Con las manos en la pared, adelantar una pierna y dejar la otra atrás con el talón apoyado.
+- Flexión de hombros: Cruzar las manos sobre la cabeza y extender los codos llevando las palmas hacia el techo.
+- Giros de cintura: Con las manos en la cintura, hacer círculos amplios con la cadera alternando el sentido.
+- Apoyo sobre un pie con sujeción: Agarrado a una silla, mantenerse sobre una pierna y después sobre la otra.
+- Posición tándem y semitándem: Con apoyo en la silla, colocar un pie delante del otro (medio pie o talón con punta) y mantener la posición.
+- Estiramiento de pectorales: Con las manos entrelazadas en la nuca, abrir y cerrar los codos.
+- Estiramiento de tobillos: Sentado y reclinado, estirar las piernas y llevar los dedos de los pies hacia uno mismo y después hacia fuera.
+- Estiramiento de tríceps con toalla: Sujetar una toalla por detrás de la espalda con una mano arriba y otra abajo y acercar las manos.
+- Lateralización de cuello: Con los hombros relajados, acercar la oreja al hombro, volver al centro y repetir al otro lado.
+- Lateralización de tronco: Inclinar el tronco a un lado cogiendo aire y volver al centro echándolo.
+- Flexión plantar (ponerse de puntillas): De pie, agarrado al respaldo de una silla, ponerse de puntillas, mantener 3 segundos y bajar despacio.
+- Flexión de rodilla de pie: Agarrado a una silla, doblar la rodilla llevando el talón hacia el glúteo sin mover el muslo.
+- Levantarse y sentarse de una silla: Sentado en una silla sin brazos, levantarse despacio usando las manos si hace falta y volver a sentarse.
+- Movilidad de tobillos sentado: Sentado, flexionar y extender los tobillos y hacer círculos con los pies.
+- Rotadores de hombro: Un brazo por arriba y otro por abajo para unir las manos a la espalda (con una toalla o pica si no se llega).
+- Flexión de bíceps: Sentado o de pie, con una pesa en cada mano, doblar los codos llevando las manos hacia los hombros.
+- Flexiones contra la pared: De pie frente a la pared, apoyar las manos a la altura del pecho y doblar los codos acercando el cuerpo.
+- Empuje desde los brazos de la silla: Sentado en una silla con brazos, agarrarse a ellos y empujar hasta despegar el cuerpo del asiento; mantener 1 s y bajar despacio inspirando.
+ACTIVIDADES DEL CATÁLOGO DESCARTADAS PARA USTED (y motivo):
+  - Abdominales (despegar hombros): requiere nivel Mejora
+  - Abdominales oblicuos: requiere nivel Mejora
+  - Apoyo sobre un pie sin sujeción: equilibrio avanzado (nivel inicial)
+  - Aquagym: no dispone de acceso a piscina
+  - Baile o aeróbic adaptado: requiere nivel Mejora
+  - Bicicleta estática: no dispone de bicicleta estática
+  - Caminar en distintas direcciones y ritmos: requiere nivel Mejora
+  - Caminar en línea recta talón-punta: requiere nivel Mejora
+  - Ciclismo: requiere nivel Mejora
+  - Desplazamientos multidireccionales con peso: equilibrio avanzado (nivel inicial)
+  - Ejercicios de suelo pélvico (Kegel): solo se propone para enfermedades concretas
+  - Estiramiento de cuádriceps de pie: requiere nivel Mejora
+  - Estiramiento de cuádriceps tumbado de lado: no dispone de colchoneta
+  - Estiramiento de isquiotibiales en banco: requiere nivel Mejora
+  - Extensión de tríceps: requiere nivel Mejora
+  - Flexión plantar sin sujeción: equilibrio avanzado (nivel inicial)
+  - Flexo-extensión alterna de piernas tumbado: no dispone de colchoneta
+  - Footing suave: alto impacto (Obesidad (IMC ≥ 30))
+  - Golf: requiere nivel Mejora
+  - Levantarse de la silla con rapidez (potencia): requiere nivel Mantenimiento
+  - Levantarse de la silla sin usar las manos: requiere nivel Mejora
+  - Natación suave: no dispone de acceso a piscina
+  - Paseos cortos con ayuda: solo se propone para enfermedades concretas
+  - Puente de glúteos: no dispone de colchoneta
+  - Remo con banda elástica: no dispone de banda elástica
+  - Respiración diafragmática: solo se propone para enfermedades concretas
+  - Rotaciones de cadera: requiere nivel Mejora
+  - Rotación de hombros tumbado: requiere nivel Mejora
+  - Rotación doble de cadera: requiere nivel Mejora
+  - Senderismo: requiere nivel Mantenimiento
+  - Sentadilla parcial: carga articular (Obesidad (IMC ≥ 30))
+  - Subir y bajar escaleras: carga articular (Obesidad (IMC ≥ 30))
+  - Tenis (dobles): alto impacto (Obesidad (IMC ≥ 30))
+  - Yoga o pilates suave: cabeza baja (Hipertensión arterial controlada)
+PRECAUCIONES
+  - Alargue la vuelta a la calma si toma fármacos vasodilatadores.
+  - No contenga la respiración al hacer fuerza (evite la maniobra de Valsalva): suelte el aire al hacer el esfuerzo.
+  - No haga ejercicio si la tensión en reposo supera 160/100 mmHg.
+  - Si toma betabloqueantes la frecuencia cardiaca no sube: guíese por la escala de Borg.
+  - El efecto del ejercicio sobre la glucosa dura 1-2 días: no deje pasar más de dos días sin actividad.
+  - Lleve azúcar o un zumo encima y, si puede, haga ejercicio acompañado.
+  - Mida la glucosa antes y después: no empiece con más de 250 mg/dl (con cetonas) o 300 mg/dl; si está por debajo de 100 mg/dl tome hidratos antes.
+  - Revise y cuide los pies a diario y use calzado con buena amortiguación.
+  - Al principio haga el aeróbico en bloques cortos y aumente antes la duración que la intensidad.
+  - Combine el ejercicio con una dieta adecuada: es la forma más eficaz de perder peso.
+  - El ejercicio nunca debe doler. Pare si nota dolor en el pecho, mareo, falta de aire
+    excesiva o palpitaciones, y consulte a su médico.
+  - Beba agua antes, durante y después; use ropa cómoda y calzado que sujete bien el pie.
+  - Cuando haga todo el programa con facilidad durante 4-6 semanas, pase al nivel siguiente.
+==============================================================================

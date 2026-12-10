@@ -1,0 +1,266 @@
+==============================================================================
+  SISTEMA EXPERTO DE PROGRAMAS DE EJERCICIO FÍSICO PARA PERSONAS MAYORES
+  Basado en las guías de la SEGG, el Ayuntamiento de Madrid, el HRU de Málaga,
+  la SEH-LELHA y 'Ejercicio físico es salud'.
+==============================================================================
+Responda a las preguntas escribiendo el número o el valor que se pide.
+--- DATOS PERSONALES ---
+Nombre: Pilar
+Edad (años) [65-110]: 81
+Sexo:
+   1. hombre
+   2. mujer
+  Opción [1-2]: 2
+Peso (kg) [30-250]: 55
+Altura (cm) [120-220]: 152
+--- SEGURIDAD ---
+¿Tiene ACTUALMENTE alguna de estas situaciones?
+   0. Ninguna
+   1. Dolor u opresión en el pecho en reposo o angina que ha empeorado
+   2. Infarto, cirugía cardiaca o embolia en el último mes
+   3. Fiebre, gripe o una infección aguda
+   4. Mareos, desmayos o palpitaciones en reposo en los últimos días
+   5. Tensión arterial en reposo por encima de 160/100 sin controlar
+  Escriba los números separados por espacios: 0
+--- ENFERMEDADES CRÓNICAS ---
+¿Qué enfermedades le ha diagnosticado su médico?
+   0. Ninguna
+   1. Cardiopatía isquémica (angina estable o infarto antiguo)
+   2. Hipertensión arterial controlada
+   3. Insuficiencia cardiaca estable
+   4. Diabetes tipo 2
+   5. Colesterol alto (dislipemia)
+   6. Artritis reumatoide
+   7. Artrosis
+   8. Dolor lumbar crónico o hernia discal
+   9. Osteoporosis
+   10. Depresión o ansiedad
+   11. Deterioro cognitivo leve
+   12. Incontinencia urinaria
+   13. Insuficiencia renal crónica
+   14. Asma
+   15. Enfermedad pulmonar obstructiva crónica (EPOC)
+  Escriba los números separados por espacios: 9 7
+--- SITUACIÓN FUNCIONAL ---
+¿Cuántas veces se ha caído en los últimos 12 meses? [0-50]: 2
+¿Cómo se desplaza habitualmente?
+   1. Sin ayuda, también fuera de casa
+   2. Con alguna limitación (bastón, ayuda ocasional, le cuesta salir solo)
+   3. Necesita andador o la ayuda de otra persona
+  Opción [1-3]: 2
+¿Lleva una prótesis de cadera? (si/no): no
+--- CONDICIÓN FÍSICA ---
+¿Puede levantarse de una silla sin usar los brazos? (si/no): no
+¿Puede mantenerse 10 segundos sobre un pie sin agarrarse? (si/no): no
+¿Cuánto tiempo puede caminar seguido sin parar?
+   1. Menos de 10 minutos
+   2. Entre 10 y 30 minutos
+   3. Más de 30 minutos
+  Opción [1-3]: 1
+Escala de Borg: 6-7 nada de esfuerzo, 9 muy ligero, 11 ligero, 13 algo duro,
+                15 duro, 17 muy duro, 19-20 esfuerzo máximo.
+¿Qué esfuerzo le supone subir dos pisos de escaleras o caminar 10 minutos deprisa? [6-20]: 16
+--- ACTIVIDAD FÍSICA ACTUAL ---
+¿Cuántos días por semana hace al menos 30 minutos de actividad física? [0-7]: 0
+¿Cuánto tiempo lleva haciendo ejercicio de forma regular?
+   1. Nunca o menos de un mes
+   2. Entre 1 y 6 meses
+   3. Más de 6 meses
+  Opción [1-3]: 1
+--- DISPONIBILIDAD Y PREFERENCIAS ---
+¿Cuántos días por semana puede dedicar al ejercicio? [3-7]: 4
+¿Cuántos minutos como máximo por sesión? [30-90]: 40
+¿De qué material dispone? (se supone que tiene una silla estable)
+   0. Ninguna
+   1. Banda elástica
+   2. Bicicleta de exterior
+   3. Bicicleta estática
+   4. Colchoneta
+   5. Escaleras
+   6. Mancuernas o botellas de agua/arena
+   7. Equipo y campo de golf
+   8. Pesas de tobillo
+   9. Acceso a piscina
+   10. Toalla
+  Escriba los números separados por espacios: 0
+¿Qué actividades le gustan o le gustaría practicar?
+   0. Ninguna
+   1. Aquagym
+   2. Baile o aeróbic adaptado
+   3. Ciclismo
+   4. Footing suave
+   5. Golf
+   6. Natación suave
+   7. Petanca
+   8. Senderismo
+   9. Tai chi
+   10. Tenis (dobles)
+   11. Yoga o pilates suave
+   12. Bicicleta estática
+   13. Caminar a paso ligero
+  Escriba los números separados por espacios: 9
+==============================================================================
+  PROGRAMA DE EJERCICIO PARA Pilar
+==============================================================================
+PERFIL (abstracción de los datos)
+  Edad: 81 años (mayor)   IMC: 23.8 (normal)
+  Condición física: baja (0/7 puntos)   Sedentario: si   Riesgo de caídas: alto
+  Condiciones consideradas:
+    - Osteoporosis
+    - Artrosis
+    - Movilidad reducida
+    - Caídas en el último año
+    - Fragilidad
+  Nivel del programa: INICIAL   FC máxima estimada (Tanaka): 151 lpm
+OBJETIVOS (peso según la asociación heurística): Resistencia (6), Fuerza (17), Equilibrio (17), Flexibilidad (5)
+CARACTERÍSTICAS DE EJERCICIO QUE SE EVITAN:
+  - Alta intensidad (nivel inicial)
+  - Alto impacto (edad de 75 años o más)
+  - Apoyo sobre una pierna (Movilidad reducida)
+  - Carga articular (Movilidad reducida)
+  - En el suelo (Movilidad reducida)
+  - Equilibrio avanzado (riesgo de caídas alto)
+  - Flexión de tronco (Osteoporosis)
+  - Marcha prolongada (Movilidad reducida)
+  - Riesgo de caída (Caídas en el último año)
+  - Torsión de tronco (Osteoporosis)
+PARÁMETROS: 3 sesiones por semana de 30 minutos. Intensidad: Borg 10-12, pulso 76-91 lpm.
+  El trabajo aeróbico se divide en bloques cortos con descansos.
+POR QUÉ:
+  - Por su edad, movilidad y condición física se le considera una persona frágil: el programa será más conservador.
+  - Nivel INICIAL: viene de un estilo de vida sedentario, tiene una condición física baja o es frágil.
+  - Riesgo de caídas alto: se refuerza el trabajo de equilibrio.
+  - El aeróbico se hará en bloques cortos con descansos por: Fragilidad.
+------------------------------------------------------------------------------
+SESIÓN 1 - Lunes - fuerza del tren inferior + resistencia (30 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Cruces de brazos -- 6-10 [muy suave (Borg 8-10)]
+    * Diagonal de cuello -- 6-10 [muy suave (Borg 8-10)]
+  Parte principal:
+    * Levantarse y sentarse de una silla -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Flexión plantar (ponerse de puntillas) -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Paseos cortos con ayuda -- 10 min seguidos [Borg 10-12, pulso 76-91 lpm]
+    * Posición tándem y semitándem -- 2 series x mantener 10 s [con apoyo en la silla]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de isquiotibiales de pie -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento lateral sentado -- 3 series x mantener 15 s por lado [tensión suave, sin dolor ni rebotes]
+------------------------------------------------------------------------------
+SESIÓN 2 - Miércoles - fuerza del tren superior y tronco + resistencia (30 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Elevación de talones -- 6-10 [muy suave (Borg 8-10)]
+    * Extensión de hombros -- 6-10 [muy suave (Borg 8-10)]
+  Parte principal:
+    * Flexiones contra la pared -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Empuje desde los brazos de la silla -- 8-10 [Borg <= 12, 1 min de descanso, soltar el aire al hacer fuerza]
+    * Paseos cortos con ayuda -- 10 min seguidos [Borg 10-12, pulso 76-91 lpm]
+    * Transferencias de peso -- 2 series x mantener 10 s [con apoyo en la silla]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de muñecas -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento de pantorrillas -- 3 series x mantener 15 s por lado [tensión suave, sin dolor ni rebotes]
+------------------------------------------------------------------------------
+SESIÓN 3 - Viernes - equilibrio + actividad + flexibilidad (30 min)
+------------------------------------------------------------------------------
+  Calentamiento:
+    * Marcha suave en el sitio o paseo lento -- 3 min aumentando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Flexión de hombros -- 6-10 [muy suave (Borg 8-10)]
+    * Lateralización de cuello -- 6-10 [muy suave (Borg 8-10)]
+  Parte principal:
+    * Posición tándem y semitándem -- 2 series x mantener 10 s [con apoyo en la silla]
+    * Transferencias de peso -- 2 series x mantener 10 s [con apoyo en la silla]
+    * Paseos cortos con ayuda -- 11 min seguidos [Borg 10-12, pulso 76-91 lpm]
+    * Estiramiento de pectorales -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+  Vuelta a la calma:
+    * Marcha suave en el sitio o paseo lento -- 2 min bajando el ritmo poco a poco [muy suave (Borg 8-10)]
+    * Estiramiento de tobillos -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+    * Estiramiento de isquiotibiales de pie -- 3 series x mantener 15 s [tensión suave, sin dolor ni rebotes]
+==============================================================================
+CÓMO SE HACEN LOS EJERCICIOS DEL PROGRAMA
+==============================================================================
+- Marcha suave en el sitio o paseo lento: Caminar despacio o marcar el paso en el sitio aumentando poco a poco el ritmo.
+- Cruces de brazos: Cruzar los brazos delante del cuerpo y subirlos descruzándolos; bajar cruzando.
+- Diagonal de cuello: Llevar la mirada arriba a la derecha y después abajo a la izquierda; repetir en sentido contrario.
+- Levantarse y sentarse de una silla: Sentado en una silla sin brazos, levantarse despacio usando las manos si hace falta y volver a sentarse.
+- Flexión plantar (ponerse de puntillas): De pie, agarrado al respaldo de una silla, ponerse de puntillas, mantener 3 segundos y bajar despacio.
+- Paseos cortos con ayuda: Varios paseos cortos al día con bastón, andador o acompañante, sin llegar a cansarse.
+- Posición tándem y semitándem: Con apoyo en la silla, colocar un pie delante del otro (medio pie o talón con punta) y mantener la posición.
+- Estiramiento de isquiotibiales de pie: Detrás de una silla, agarrado al respaldo, inclinar el cuerpo flexionando las caderas con la espalda recta.
+- Estiramiento lateral sentado: Sentado con la espalda recta, subir un brazo por encima de la cabeza e inclinarse suavemente hacia el lado contrario.
+- Elevación de talones: De pie, con los pies alineados con la cadera, subir y bajar los talones despacio.
+- Extensión de hombros: Entrelazar las manos detrás del cuerpo con los brazos extendidos y separarlas de la espalda.
+- Flexiones contra la pared: De pie frente a la pared, apoyar las manos a la altura del pecho y doblar los codos acercando el cuerpo.
+- Empuje desde los brazos de la silla: Sentado en una silla con brazos, agarrarse a ellos y empujar hasta despegar el cuerpo del asiento; mantener 1 s y bajar despacio inspirando.
+- Transferencias de peso: De pie junto a una silla, pasar el peso del cuerpo de una pierna a otra despacio.
+- Estiramiento de muñecas: Manos juntas en posición de oración; subir los codos hasta que los antebrazos queden paralelos al suelo.
+- Estiramiento de pantorrillas: Con las manos en la pared, adelantar una pierna y dejar la otra atrás con el talón apoyado.
+- Flexión de hombros: Cruzar las manos sobre la cabeza y extender los codos llevando las palmas hacia el techo.
+- Lateralización de cuello: Con los hombros relajados, acercar la oreja al hombro, volver al centro y repetir al otro lado.
+- Estiramiento de pectorales: Con las manos entrelazadas en la nuca, abrir y cerrar los codos.
+- Estiramiento de tobillos: Sentado y reclinado, estirar las piernas y llevar los dedos de los pies hacia uno mismo y después hacia fuera.
+ACTIVIDADES DEL CATÁLOGO DESCARTADAS PARA USTED (y motivo):
+  - Abdominales (despegar hombros): flexión de tronco (Osteoporosis)
+  - Abdominales oblicuos: flexión de tronco (Osteoporosis)
+  - Aperturas de pectoral: no dispone de mancuernas o botellas de agua/arena
+  - Apoyo sobre un pie con sujeción: apoyo sobre una pierna (Movilidad reducida)
+  - Apoyo sobre un pie sin sujeción: apoyo sobre una pierna (Movilidad reducida)
+  - Aquagym: no dispone de acceso a piscina
+  - Baile o aeróbic adaptado: requiere nivel Mejora
+  - Bicicleta estática: no dispone de bicicleta estática
+  - Brazos en candelabro (trapecios): no dispone de mancuernas o botellas de agua/arena
+  - Caminar a paso ligero: marcha prolongada (Movilidad reducida)
+  - Caminar en distintas direcciones y ritmos: requiere nivel Mejora
+  - Caminar en línea recta talón-punta: requiere nivel Mejora
+  - Ciclismo: riesgo de caída (Caídas en el último año)
+  - Desplazamientos multidireccionales con peso: equilibrio avanzado (riesgo de caídas alto)
+  - Ejercicios de suelo pélvico (Kegel): solo se propone para enfermedades concretas
+  - Elevación lateral de brazos (deltoides): no dispone de mancuernas o botellas de agua/arena
+  - Elevación lateral de pierna: apoyo sobre una pierna (Movilidad reducida)
+  - Estiramiento de cuádriceps de pie: apoyo sobre una pierna (Movilidad reducida)
+  - Estiramiento de cuádriceps tumbado de lado: en el suelo (Movilidad reducida)
+  - Estiramiento de isquiotibiales en banco: requiere nivel Mejora
+  - Estiramiento de tríceps con toalla: no dispone de toalla
+  - Extensión de cadera: apoyo sobre una pierna (Movilidad reducida)
+  - Extensión de tríceps: requiere nivel Mejora
+  - Flexión de bíceps: no dispone de mancuernas o botellas de agua/arena
+  - Flexión de cadera de pie: apoyo sobre una pierna (Movilidad reducida)
+  - Flexión de rodilla de pie: apoyo sobre una pierna (Movilidad reducida)
+  - Flexión plantar sin sujeción: equilibrio avanzado (riesgo de caídas alto)
+  - Flexo-extensión alterna de piernas tumbado: en el suelo (Movilidad reducida)
+  - Footing suave: alto impacto (edad de 75 años o más)
+  - Giros de cintura: torsión de tronco (Osteoporosis)
+  - Golf: torsión de tronco (Osteoporosis)
+  - Incorporación desde semi-echado: flexión de tronco (Osteoporosis)
+  - Levantarse de la silla con rapidez (potencia): requiere nivel Mantenimiento
+  - Levantarse de la silla sin usar las manos: requiere nivel Mejora
+  - Natación suave: no dispone de acceso a piscina
+  - Puente de glúteos: en el suelo (Movilidad reducida)
+  - Remo con banda elástica: no dispone de banda elástica
+  - Respiración diafragmática: solo se propone para enfermedades concretas
+  - Rotaciones de cadera: flexión de tronco (Osteoporosis)
+  - Rotación de hombros tumbado: en el suelo (Movilidad reducida)
+  - Rotación doble de cadera: en el suelo (Movilidad reducida)
+  - Senderismo: marcha prolongada (Movilidad reducida)
+  - Sentadilla parcial: carga articular (Movilidad reducida)
+  - Subir y bajar escaleras: carga articular (Movilidad reducida)
+  - Tenis (dobles): alto impacto (edad de 75 años o más)
+  - Yoga o pilates suave: en el suelo (Movilidad reducida)
+PRECAUCIONES
+  - Mantenga la espalda recta en todos los ejercicios y evite doblar o girar la columna con carga.
+  - El ejercicio no debe doler: si una articulación duele, reduzca la carga.
+  - Reducir peso es fundamental para proteger el cartílago.
+  - Use el bastón o andador en los desplazamientos y haga los ejercicios sentado o con apoyo.
+  - Varios paseos cortos al día son mejor que uno largo; pare antes de cansarse.
+  - Haga los ejercicios de equilibrio junto a una silla estable o con alguien cerca.
+  - Revise el hogar: buena iluminación, alfombras fijas y pasillos despejados.
+  - Los ejercicios de fuerza son los más eficaces para recuperar autonomía.
+  - Progrese muy poco a poco: empiece con 5-10 minutos de aeróbico y súbalo hasta 15-30 minutos.
+  - El ejercicio nunca debe doler. Pare si nota dolor en el pecho, mareo, falta de aire
+    excesiva o palpitaciones, y consulte a su médico.
+  - Beba agua antes, durante y después; use ropa cómoda y calzado que sujete bien el pie.
+  - Cuando haga todo el programa con facilidad durante 4-6 semanas, pase al nivel siguiente.
+==============================================================================
